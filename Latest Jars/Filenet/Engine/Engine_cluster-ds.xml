@@ -1,0 +1,14 @@
+<!DOCTYPE connection-factories PUBLIC "-//JBoss//DTD JBOSS JCA Config 1.5//EN" "http://www.jboss.org/j2ee/dtd/jboss-ds_1_5.dtd"> 
+<!--
+    The Engine resource adaptor service configuration
+-->
+<connection-factories>
+  <no-tx-connection-factory>
+    <jndi-name>FileNet/Local/ConnectionFactory</jndi-name>
+    <use-java-context>false</use-java-context>
+    <rar-name>Engine-jbc.ear#engine.rar</rar-name>
+    <connection-definition>
+        com.filenet.apiimpl.transport.ConnectionFactory 
+    </connection-definition>
+  </no-tx-connection-factory>
+</connection-factories>
